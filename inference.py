@@ -73,7 +73,7 @@ def asignar_mejor_premio(row):
 # ---------------------- CARGA Y TRANSFORMACIÓN ---------------------- #
 
 def get_X():
-    df = pd.read_csv(os.getenv("INFERENCE_DATA_PATH", "bookings_test.csv"))
+    df = pd.read_csv(os.getenv("INFERENCE_DATA_PATH", "bookings.csv"))
     hotels = pd.read_csv("hotels.csv")
 
     for col in ['arrival_date', 'booking_date', 'reservation_status_date']:

@@ -13,8 +13,8 @@ COPY . /app
 RUN pip install -r requirements.txt
 
 # Variables de entorno para rutas
-ENV INFERENCE_DATA_PATH=/app/bookings_test.csv
-ENV TRAIN_DATA_PATH=/app/bookings_train.csv
+ENV INFERENCE_DATA_PATH=/app/bookings.csv
+ENV TRAIN_DATA_PATH=/app/bookings.csv
 ENV MODEL_PATH=/app/pipeline_xgb.cloudpkl
 
 # === INSTRUCCIONES DE USO ===

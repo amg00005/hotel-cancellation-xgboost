@@ -1,3 +1,5 @@
+[English](README.en.md) · **Español**
+
 <p align="center"><img src="assets/cabecera.svg" alt="Hotel con ventanas que se apagan" width="100%"></p>
 
 # Predicción de cancelaciones de hotel
@@ -35,7 +37,7 @@ La primera versión usaba `reservation_status` como variable. Esa columna ya dic
 
 ## Cómo ejecutarlo
 
-Los datos de reservas son material de la asignatura y no se incluyen. Guarda `bookings_train.csv` y `bookings_test.csv` en la raíz.
+Las reservas están en `bookings.csv` y los hoteles en `hotels.csv`.
 
 ```bash
 pip install -r requirements.txt

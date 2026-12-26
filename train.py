@@ -16,7 +16,7 @@ set_config(transform_output="pandas")
 
 def get_X_y():
     # Carga de datos
-    bookings = pd.read_csv(os.getenv("TRAIN_DATA_PATH", "bookings_train.csv"))
+    bookings = pd.read_csv(os.getenv("TRAIN_DATA_PATH", "bookings.csv"))
     hotels = pd.read_csv("hotels.csv")
 
     # Transformaciones de fechas
