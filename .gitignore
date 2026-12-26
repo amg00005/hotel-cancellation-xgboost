@@ -1,0 +1,6 @@
+bookings_*.csv
+*.cloudpkl
+output_predictions.csv
+__pycache__/
+venv/
+.DS_Store
